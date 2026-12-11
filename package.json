@@ -4,7 +4,7 @@
   "description": "Riot.js components showcase",
   "main": "gulpfile.js",
   "devDependencies": {
-    "@babel/core": "^7.5.5",
+    "@babel/core": "^7.29.17",
     "@babel/preset-env": "^7.5.5",
     "del": "^5.1.0",
     "gift": "^0.10.2",
