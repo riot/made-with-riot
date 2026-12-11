@@ -15,7 +15,7 @@
     "gulp-concat": "^2.6.1",
     "gulp-connect": "^5.7.0",
     "gulp-gh-pages": "^0.6.0-6",
-    "gulp-notify": "^3.2.0",
+    "gulp-notify": "^5.0.0",
     "gulp-rename": "^1.4.0",
     "gulp-riot": "^1.1.5",
     "gulp-sass": "^5.1.0",
